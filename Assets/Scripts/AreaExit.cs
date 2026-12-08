@@ -15,7 +15,7 @@ public class AreaExit : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.tag == "player")
+        if (collision.gameObject.tag == "Player")
         {
             SceneManager.LoadScene(newScene);
             Settings.enterPointId = enterPointId;
