@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5010665947124258273}
   - component: {fileID: 8689511052314381567}
   - component: {fileID: 2403296497498078307}
+  - component: {fileID: 426966686139811145}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -157,3 +158,28 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &426966686139811145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5116982413777764848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8fee0cf3fa02d9469fa433ebda83395, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player
+  rb: {fileID: 0}
+  moveAction:
+    m_Name: Move
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 2bafb469-ad5a-4791-9e24-db63ac4e025e
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+    m_Priority: 0
+  moveValue: {x: 0, y: 0}
+  moveSpeed: 7

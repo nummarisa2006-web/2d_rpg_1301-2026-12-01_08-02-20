@@ -41,5 +41,18 @@ public class Player : MonoBehaviour
     {
         moveValue = moveAction.ReadValue<Vector2>();
         rb.linearVelocity = moveValue * moveSpeed;
+
+        ClampPosition();
+    }
+
+    private void ClampPosition()
+    {
+        Vector2 downLeft = MapManager.instance.Themap.localBounds.min;
+        Vector2 topRight = MapManager.instance.Themap.localBounds.max;
+
+        float clampX = Mathf.Clamp(transform.position.x, downLeft.x, topRight.x);
+        float clampY = Mathf.Clamp(transform.position.y, downLeft.y, topRight.y);
+
+        transform.position = new Vector3(clampX, clampY, 0f);
     }
 }
