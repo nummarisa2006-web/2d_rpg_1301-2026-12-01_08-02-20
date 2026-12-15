@@ -1349,6 +1349,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameManager
       objectReference: {fileID: 0}
+    - target: {fileID: 3317613689009256088, guid: a17cb6515e2cfa345b2c9c66462093cc, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4959999587165283060, guid: a17cb6515e2cfa345b2c9c66462093cc, type: 3}
       propertyPath: theMap
       value: 
