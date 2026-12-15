@@ -16,6 +16,7 @@ public class Player : MonoBehaviour
     [SerializeField]
     private int moveSpeed;
 
+    [SerializeField]
     private Animator anim;
 
     public static Player instance;

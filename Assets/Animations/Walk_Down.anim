@@ -23,7 +23,7 @@ AnimationClip:
     - time: 0
       value: {fileID: 7152930139536384079, guid: 277080ff5a7308f40a2890eae3608b78, type: 3}
     - time: 0.16666667
-      value: {fileID: 7152930139536384079, guid: 277080ff5a7308f40a2890eae3608b78, type: 3}
+      value: {fileID: -5725962078152895296, guid: 277080ff5a7308f40a2890eae3608b78, type: 3}
     - time: 0.33333334
       value: {fileID: -8401692288953904933, guid: 277080ff5a7308f40a2890eae3608b78, type: 3}
     - time: 0.5
@@ -54,7 +54,7 @@ AnimationClip:
       metaData: 0
     pptrCurveMapping:
     - {fileID: 7152930139536384079, guid: 277080ff5a7308f40a2890eae3608b78, type: 3}
-    - {fileID: 7152930139536384079, guid: 277080ff5a7308f40a2890eae3608b78, type: 3}
+    - {fileID: -5725962078152895296, guid: 277080ff5a7308f40a2890eae3608b78, type: 3}
     - {fileID: -8401692288953904933, guid: 277080ff5a7308f40a2890eae3608b78, type: 3}
     - {fileID: 7888922196035610388, guid: 277080ff5a7308f40a2890eae3608b78, type: 3}
     - {fileID: 7152930139536384079, guid: 277080ff5a7308f40a2890eae3608b78, type: 3}
