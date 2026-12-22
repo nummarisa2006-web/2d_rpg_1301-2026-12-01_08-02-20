@@ -73,7 +73,12 @@ public class UIManager : MonoBehaviour
     public void ToggleMainPane(bool flag)
     {
         if (flag)
+        {
             UpdateHeroStatsPanel();
+            MapManager.instance.Player.CanMove = false;
+        }
+        else
+            MapManager.instance.Player.CanMove = true;
 
         mainPanel.SetActive(flag);
     }
